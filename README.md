@@ -1,7 +1,5 @@
 # Approved, Then Swapped: TOCTOU Races in A2A Approval Flows
 
-## What this is
-
 In an Agent2Agent (A2A) approval flow, an agent proposes a plan, pauses with
 `INPUT_REQUIRED`, and acts once an approver says yes. A2A leaves the scope of that approval to
 the application. When a collaborating agent rewrites the shared task between approval and
